@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readify | Feedback</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="https://via.placeholder.com/32" type="image/png">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">Readify</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explorer.html">Explorer</a></li>
+      <li><a href="progress.html">Progress</a></li>
+      <li><a href="recommender.html">Recommender</a></li>
+      <li><a href="flow.html">Flow</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+<main style="padding:30px; text-align:center;">
+
+<h1>Feedback</h1>
+
+<form onsubmit="submitFeedback(event)">
+  <input type="text" id="name" placeholder="Name" required><br><br>
+  <input type="email" id="email" placeholder="Email" required><br><br>
+  <textarea id="message" placeholder="Message" required></textarea><br><br>
+  <button type="submit">Submit</button>
+</form>
+
+<p id="confirmationMessage"></p>
+
+<hr style="margin:40px 0;">
+
+<h2>FAQ</h2>
+
+<div class="faq-item">
+  <h4 onclick="toggleFAQ(this)">What is Readify?</h4>
+  <p class="faq-answer">Readify is a book recommendation and reading tracker platform.</p>
+</div>
+
+<div class="faq-item">
+  <h4 onclick="toggleFAQ(this)">Is my data saved?</h4>
+  <p class="faq-answer">Yes, using localStorage in your browser.</p>
+</div>
+
+</main>
+
+<script src="./data.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readify | Reading Flow</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="https://via.placeholder.com/32" type="image/png">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">Readify</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explorer.html">Explorer</a></li>
+      <li><a href="progress.html">Progress</a></li>
+      <li><a href="recommender.html">Recommender</a></li>
+      <li><a href="flow.html">Flow</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+<main style="text-align:center; padding:30px;">
+
+<h1>Reading Flow</h1>
+
+<h3>Cozy Background Sound</h3>
+
+<audio id="cozyAudio" loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<button onclick="toggleSound()">Toggle Sound</button>
+
+<hr style="margin:40px 0;">
+
+<h3>Mark Completed Book</h3>
+
+<input type="text" id="completedBookInput" placeholder="Enter Book Title">
+<button onclick="addCompletedBook()">Add</button>
+
+<h3>Completed Books</h3>
+<ul id="completedBooksList"></ul>
+
+</main>
+
+<script src="./data.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readify | Recommender</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="https://via.placeholder.com/32" type="image/png">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">Readify</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explorer.html">Explorer</a></li>
+      <li><a href="progress.html">Progress</a></li>
+      <li><a href="recommender.html">Recommender</a></li>
+      <li><a href="flow.html">Flow</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+<main style="text-align:center; padding:30px;">
+
+<h1>Random Book Recommender</h1>
+
+<select id="genreSelect">
+  <option value="">Select Genre</option>
+  <option value="Fantasy">Fantasy</option>
+  <option value="Sci-Fi">Sci-Fi</option>
+  <option value="Fiction">Fiction</option>
+</select>
+
+<select id="lengthSelect">
+  <option value="">Select Length</option>
+  <option value="short">Short (&lt; 200 pages)</option>
+  <option value="medium">Medium (200-350 pages)</option>
+  <option value="long">Long (&gt; 350 pages)</option>
+</select>
+
+<br><br>
+
+<button onclick="recommendBook()">Recommend</button>
+<button onclick="recommendBook()">Pick Again</button>
+
+<div id="recommendationResult" class="recommend-box"></div>
+
+<br>
+<button onclick="saveToReadingList()">Save to Reading List</button>
+
+<h3>Your Reading List</h3>
+<ul id="readingList"></ul>
+
+</main>
+
+<script src="./data.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

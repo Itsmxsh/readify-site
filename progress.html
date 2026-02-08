@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readify | Reading Progress</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="https://via.placeholder.com/32" type="image/png">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">Readify</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explorer.html">Explorer</a></li>
+      <li><a href="progress.html">Progress</a></li>
+      <li><a href="recommender.html">Recommender</a></li>
+      <li><a href="flow.html">Flow</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+<main style="padding:30px; text-align:center;">
+
+<h1>Reading Progress Tracker</h1>
+
+<form onsubmit="calculateProgress(event)">
+  <input type="number" id="totalPages" placeholder="Total Pages" required><br><br>
+  <input type="number" id="pagesRead" placeholder="Pages Read" required><br><br>
+  <input type="number" id="readingSpeed" placeholder="Pages per Day" required><br><br>
+  <button type="submit">Calculate</button>
+</form>
+
+<br>
+
+<div id="resultSection" style="display:none;">
+  <h3 id="percentageText"></h3>
+  <h3 id="daysText"></h3>
+
+  <div class="progress-bar">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <button onclick="saveProgress()">Save Progress</button>
+</div>
+
+</main>
+
+<script src="./data.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

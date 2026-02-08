@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Readify | Explorer</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="https://via.placeholder.com/32" type="image/png">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">Readify</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="explorer.html">Explorer</a></li>
+      <li><a href="progress.html">Progress</a></li>
+      <li><a href="recommender.html">Recommender</a></li>
+      <li><a href="flow.html">Flow</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+<main>
+
+<h1 style="text-align:center; margin:20px;">Book Explorer</h1>
+
+<div style="text-align:center; margin-bottom:20px;">
+  <input type="text" id="searchInput" placeholder="Search by title or author">
+  <select id="genreFilter">
+    <option value="">All Genres</option>
+    <option value="Fantasy">Fantasy</option>
+    <option value="Sci-Fi">Sci-Fi</option>
+    <option value="Fiction">Fiction</option>
+  </select>
+  <button onclick="filterBooks()">Search</button>
+</div>
+
+<div id="bookContainer" class="book-grid"></div>
+
+</main>
+
+<!-- Modal -->
+<div id="bookModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalSynopsis"></p>
+
+    <h3>Sequels / Prequels</h3>
+    <ul id="modalSequels"></ul>
+
+    <h3>Ratings</h3>
+    <table border="1">
+      <tr>
+        <th>Rating</th>
+      </tr>
+      <tr>
+        <td id="modalRating"></td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<script src="./data.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

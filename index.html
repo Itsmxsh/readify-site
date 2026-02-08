@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Readify | Home</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" href="https://via.placeholder.com/32" type="image/png" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">Readify</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="explorer.html">Explorer</a></li>
+          <li><a href="progress.html">Progress</a></li>
+          <li><a href="recommender.html">Recommender</a></li>
+          <li><a href="flow.html">Flow</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-text">
+          <h1 id="quoteText"></h1>
+        </div>
+        <div class="hero-image"></div>
+      </section>
+
+      <section class="author-section">
+        <h2 id="authorOfDay"></h2>
+      </section>
+
+      <section class="newsletter">
+        <h3>Subscribe to our Newsletter</h3>
+        <input
+          type="email"
+          id="newsletterEmail"
+          placeholder="Enter your email"
+        />
+        <button onclick="saveNewsletter()">Subscribe</button>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Readify. All rights reserved.</p>
+    </footer>
+
+    <script src="./data.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
